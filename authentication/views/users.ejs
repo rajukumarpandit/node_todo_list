@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Users</title></head>
+<body>
+  <h1>User List</h1>
+  <ul>
+    <% users.forEach(user => { %>
+      <li><%= user.password %> - <%= user.email %></li>
+    <% }) %>
+  </ul>
+
+  <h2>Add New User</h2>
+  <form method="POST" action="/users">
+      <input name="email" placeholder="Email" required>
+      <input name="password" placeholder="password" required>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
